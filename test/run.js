@@ -3,7 +3,7 @@
  * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
 "use strict";
 
-var Mocha = require("mocha");
+var { Mocha } = require("mocha");
 var mocha = new Mocha({
   ui: "bdd",
   reporter: "spec",
