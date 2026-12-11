@@ -29,7 +29,7 @@ Options:
 
 To create a new release, do the following:
 
-* Pull from master to make sure you're up to date.
+* Pull from main to make sure you're up to date.
 * Bump the version in `package.json`.
 * Commit and push the version change
   (or create and merge a pull request for it).
